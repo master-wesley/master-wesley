@@ -32,13 +32,6 @@
 
 ---
 
-### 📈 GitHub Stats
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=master-wesley&show_icons=true&theme=radical&hide_border=true" alt="Wesley's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=master-wesley&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
-</p>
-
----
 
 ### 🛠️ Key Contributions & Projects
 - **Agentic Workflow Engines**: Architected multi-step reasoning frameworks (ReAct) for complex task decomposition.
