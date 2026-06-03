@@ -48,10 +48,4 @@
 
 ---
 
-### 📫 Connect with me
-- 📧 [wesleygrantismail@gmail.com](mailto:wesleygrantismail@gmail.com)
-- 💼 [LinkedIn](https://linkedin.com/in/wesley-grant) (placeholder)
-- 🌍 [Portfolio](https://wesleygrant.dev) (placeholder)
-
----
 *“History of solving the most critical business challenges, from architecting foundational AI to delivering double-digit improvements in revenue and efficiency.”*
